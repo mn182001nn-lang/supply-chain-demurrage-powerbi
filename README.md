@@ -22,13 +22,7 @@ An end-to-end Power BI analytics project examining shipment delays, demurrage an
 - **Operation:** Shipment delay breakdown by shipping mode (**Sea Freight**, **Air Freight**, **Land Freight**), delay rate by port, and port locations.
 - **Supplier Decision:** Delay loss simulation, supplier profit vs. delay loss comparison, affected customers, and supplier scorecard.
 
-*(Upload your dashboard screenshots to the repository and update the image paths below if needed)*
-![Executive Summary](<img width="1311" height="714" alt="Screenshot 2026-12-04 105529" src="https://github.com/user-attachments/assets/e84bdc13-0ca8-4ff6-a6ff-ca2f6b51769f" />
-)
-![Operation](<img width="1325" height="761" alt="Screenshot 2026-12-04 105636" src="https://github.com/user-attachments/assets/9526743c-76f9-4d94-ac35-47cc33e229ca" />
-)
-![Supplier Decision](<img width="1303" height="744" alt="Screenshot 2026-12-04 105706" src="https://github.com/user-attachments/assets/11014670-0e0d-40e7-acfb-18c7e01f9f93" />
-)
+
 
 ## 💡 Recommendations
 1. **Prioritize High-Delay Ports & Sea Freight:** Focus monitoring and early documentation on high-delay-rate ports (such as Shanghai, Ningbo, and Sokhna) and Sea Freight shipments where delay volume is highest.
